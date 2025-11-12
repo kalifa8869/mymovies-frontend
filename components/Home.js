@@ -52,7 +52,7 @@ function Home() {
 
 
   useEffect(() => {
-    fetch('http://localhost:3000/movie')
+    fetch('https://mymovies-backend-jet.vercel.app/movie')
       .then(response => response.json())
       .then(data => {
         const newArray = data.now.results.map((movie, i) => {
